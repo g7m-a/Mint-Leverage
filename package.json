@@ -1,0 +1,16 @@
+{
+  "name": "mint-leverage",
+  "version": "1.0.0",
+  "description": "区块链杠杆游戏 Mint Leverage",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "contracts"
+  ],
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "compile": "cd contracts && npx hardhat compile",
+    "deploy": "cd contracts && npx hardhat run scripts/deploy.js --network sepolia"
+  }
+}
